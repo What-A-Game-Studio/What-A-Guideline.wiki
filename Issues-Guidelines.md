@@ -1,0 +1,20 @@
+🐛  - `:bug:` Fix a bug.
+
+✨ - `:sparkles:` Introduce new feature.
+
+🗄️  - `:file_cabinet:` Add File(s)
+
+🗑️ - `:wastebasket:` Remove files
+
+❌ - `:x:` Remove Feature
+
+♻️  - `:recycle:` Refactor code.
+
+🚚  - `:truck:` Move or rename resources (e.g.: files, paths, routes).
+
+⚡ - `:zap:` Improve performance.
+
+🔥 - `:fire` Urgent
+
+🍱 - `:bento:` Add or update assets.
+
