@@ -1,20 +1,23 @@
-* 🐛 - `:bug:` Fix a bug.
-* ✨ - `:sparkles:` Introduce new feature.
-* 🔁 - `:repeat:` Update features
-* ❌ - `:x:` Remove Feature
+Actions : 
+* ➕ - ` :heavy_plus_sign: ` Add 
+* 🔁 - `:repeat:` Update 
+* ♻️  - `:recycle:` Refactor
+* ➖ - ` heavy_minus_sign: ` Remove 
+* 🔧 - `:wrench:` Fix
+* 🚚  - `:truck:` Move or rename
+
+Types :
+* ✨ - `:sparkles:` Feature(s)
+* 🗄️ - `:file_cabinet:` File(s)
+* 💡 - `:bulb:` Comment(s)
+* 🎨 - `:art:` Asset(s)
+* 💄 - `:lipstick:` UI
+* 📝 - ` :memo: ` Documentation
+* 🧱  - `:bricks:` Infrastructure
+
 * 🚧  - `:construction:` Work in progress 
-* 🗄️ - `:file_cabinet:` Add File(s)
-* 🗑️ - `:wastebasket:` Remove files
-* ➕ - ` :heavy_plus_sign: ` Add package
-* ➖ - ` heavy_minus_sign: ` Remove package
-* ♻️  - `:recycle:` Refactor code.
-* 🚚  - `:truck:` Move or rename resources (e.g.: files, paths, routes).
 * ⚡ - `:zap:` Improve performance.
 * 🔥 - `:fire` Urgent
-* 🎨 - `:art:` Add or update assets.
-* 💡 - `:bulb:` Add or update comments in source code.
-* 🧱  - `:bricks:` Infrastructure changes
-* 📝 - ` :memo: ` Add or update documentation
 
 
 
