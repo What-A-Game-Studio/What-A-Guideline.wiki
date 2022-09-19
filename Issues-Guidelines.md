@@ -14,10 +14,15 @@ Types :
 * 💄 - `:lipstick:` UI
 * 📝 - ` :memo: ` Documentation
 * 🧱  - `:bricks:` Infrastructure
+* ⚡ - `:zap:` Performance.
 
-* 🚧  - `:construction:` Work in progress 
-* ⚡ - `:zap:` Improve performance.
+
+Additional information :
 * 🔥 - `:fire` Urgent
+* 🚧  - `:construction:` Work in progress 
+
+
+
 
 
 
