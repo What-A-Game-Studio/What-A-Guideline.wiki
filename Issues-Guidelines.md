@@ -10,3 +10,7 @@
 * 🎨 - `:art:` Add or update assets.
 * 💡 - `:bulb:` Add or update comments in source code.
 
+
+
+
+_Based on [gitmoji](https://gitmoji.dev/)_
