@@ -1,5 +1,6 @@
 * 🐛 - `:bug:` Fix a bug.
 * ✨ - `:sparkles:` Introduce new feature.
+* 🔁 - `:repeat:` Update features
 * ❌ - `:x:` Remove Feature
 * 🚧  - `:construction:` Work in progress 
 * 🗄️ - `:file_cabinet:` Add File(s)
@@ -14,7 +15,6 @@
 * 💡 - `:bulb:` Add or update comments in source code.
 * 🧱  - `:bricks:` Infrastructure changes
 * 📝 - ` :memo: ` Add or update documentation
-
 
 
 
