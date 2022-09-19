@@ -1,7 +1,7 @@
 * 🐛 - `:bug:` Fix a bug.
 * ✨ - `:sparkles:` Introduce new feature.
 * ❌ - `:x:` Remove Feature
-🚧  - `:construction:` Work in progress 
+* 🚧  - `:construction:` Work in progress 
 * 🗄️ - `:file_cabinet:` Add File(s)
 * 🗑️ - `:wastebasket:` Remove files
 * ➕ - ` :heavy_plus_sign: ` Add package
