@@ -9,6 +9,8 @@
 * 🔥 - `:fire` Urgent
 * 🎨 - `:art:` Add or update assets.
 * 💡 - `:bulb:` Add or update comments in source code.
+* 🧱  - `:bricks:` Infrastructure changes
+* 📝 - ` :memo: ` Add or update documentation
 
 
 
