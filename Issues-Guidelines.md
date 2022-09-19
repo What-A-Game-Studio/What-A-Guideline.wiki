@@ -6,7 +6,7 @@ Actions :
 * 🔧 - `:wrench:` Fix
 * 🚚  - `:truck:` Move or rename
 
-Types :
+Subject :
 * ✨ - `:sparkles:` Feature(s)
 * 🗄️ - `:file_cabinet:` File(s)
 * 💡 - `:bulb:` Comment(s)
@@ -17,7 +17,7 @@ Types :
 * ⚡ - `:zap:` Performance.
 
 
-Additional information :
+Additional informations :
 * 🔥 - `:fire` Urgent
 * 🚧  - `:construction:` Work in progress 
 
