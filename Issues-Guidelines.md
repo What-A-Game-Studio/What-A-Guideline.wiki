@@ -1,10 +1,10 @@
 Actions : 
-* ➕ - ` :heavy_plus_sign: ` Add 
+* ✔️ - ` :heavy_check_mark: ` Add 
+* ❌ - ` :x: ` Remove 
 * 🔁 - `:repeat:` Update 
-* ♻️  - `:recycle:` Refactor
-* ➖ - ` heavy_minus_sign: ` Remove 
+* ♻️ - `:recycle:` Refactor
 * 🔧 - `:wrench:` Fix
-* 🚚  - `:truck:` Move or rename
+* 🚚 - `:truck:` Move or rename
 
 Subject :
 * ✨ - `:sparkles:` Feature(s)
@@ -13,13 +13,12 @@ Subject :
 * 🎨 - `:art:` Asset(s)
 * 💄 - `:lipstick:` UI
 * 📝 - ` :memo: ` Documentation
-* 🧱  - `:bricks:` Infrastructure
+* 🧱 - `:bricks:` Infrastructure
 * ⚡ - `:zap:` Performance.
-
 
 Additional informations :
 * 🔥 - `:fire` Urgent
-* 🚧  - `:construction:` Work in progress 
+* 🚧 - `:construction:` Work in progress 
 
 
 
