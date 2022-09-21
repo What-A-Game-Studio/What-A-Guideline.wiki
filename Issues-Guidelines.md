@@ -1,5 +1,5 @@
 Actions : 
-* ✔️ - ` :heavy_check_mark: ` Add 
+* ✅ - ` :white_check_mark: ` Add 
 * ❌ - ` :x: ` Remove 
 * 🔁 - `:repeat:` Update 
 * ♻️ - `:recycle:` Refactor
