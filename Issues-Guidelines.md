@@ -15,7 +15,7 @@ Subject :
 * 📝 - ` :memo: ` Documentation
 * 🧱 - `:bricks:` Infrastructure
 * ⚡ - `:zap:` Performance.
-* 🔀 - `:twisted_rightwards_arrows:`
+* 🔀 - `:twisted_rightwards_arrows:` Merge or Pull related 
 
 Additional informations :
 * 🔥 - `:fire` Urgent
