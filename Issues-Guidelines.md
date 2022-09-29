@@ -15,6 +15,7 @@ Subject :
 * 📝 - ` :memo: ` Documentation
 * 🧱 - `:bricks:` Infrastructure
 * ⚡ - `:zap:` Performance.
+* 🔀 - `:twisted_rightwards_arrows:`
 
 Additional informations :
 * 🔥 - `:fire` Urgent
