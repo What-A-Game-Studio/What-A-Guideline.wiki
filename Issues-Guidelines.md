@@ -8,7 +8,7 @@ Actions :
 
 Subject :
 * ✨ - `:sparkles:` Feature(s)
-* 🗄️ - `:file_cabinet:` File(s)
+* 📁 - `:file_folder:` File(s)
 * 💡 - `:bulb:` Comment(s)
 * 🎨 - `:art:` Asset(s)
 * 💄 - `:lipstick:` UI
