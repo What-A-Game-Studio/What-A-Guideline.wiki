@@ -13,7 +13,7 @@ Subject :
 * 🎨 - `:art:` Asset(s)
 * 💄 - `:lipstick:` UI
 * 📝 - ` :memo: ` Documentation
-* 🧱 - `:bricks:` Infrastructure
+* 🏭 - `:factory:` Infrastructure
 * ⚡ - `:zap:` Performance.
 * 🔀 - `:twisted_rightwards_arrows:` Merge or Pull related 
 
