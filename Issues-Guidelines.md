@@ -5,6 +5,7 @@ Actions :
 * ♻️ - `:recycle:` Refactor
 * 🔧 - `:wrench:` Fix
 * 🚚 - `:truck:` Move or rename
+* 💫 -  `:dizzy:` tweak 
 
 Subject :
 * ✨ - `:sparkles:` Feature(s)
