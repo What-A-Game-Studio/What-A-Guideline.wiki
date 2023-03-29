@@ -17,6 +17,7 @@ Subject :
 * 🏭 - `:factory:` Infrastructure
 * ⚡ - `:zap:` Performance.
 * 🔀 - `:twisted_rightwards_arrows:` Merge or Pull related 
+* 🐛 - `:bug:` Debug
 
 Additional informations :
 * 🔥 - `:fire` Urgent
