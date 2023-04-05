@@ -1,4 +1,4 @@
-Actions : 
+## Actions : 
 * ✅ - ` :white_check_mark: ` Add 
 * ❌ - ` :x: ` Remove 
 * 🔁 - `:repeat:` Update 
@@ -7,7 +7,7 @@ Actions :
 * 🚚 - `:truck:` Move or rename
 * 💫 -  `:dizzy:` tweak 
 
-Subject :
+## Subject :
 * ✨ - `:sparkles:` Feature(s)
 * 📁 - `:file_folder:` File(s)
 * 💡 - `:bulb:` Comment(s)
@@ -19,7 +19,7 @@ Subject :
 * 🔀 - `:twisted_rightwards_arrows:` Merge or Pull related 
 * 🐛 - `:bug:` Debug
 
-Additional informations :
+## Additional informations :
 * 🔥 - `:fire` Urgent
 * 🚧 - `:construction:` Work in progress 
 
