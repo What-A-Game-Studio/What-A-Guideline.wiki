@@ -18,7 +18,7 @@
 * ⚡ - `:zap:` Performance.
 * 🔀 - `:twisted_rightwards_arrows:` Merge or Pull related 
 * 🐛 - `:bug:` Debug
-* 🛠️ -  `:hammer_and_wrench:` Tool related
+* 🔨  -  `:hammer:` Tool related
 
 ## Additional informations :
 * 🔥 - `:fire` Urgent
