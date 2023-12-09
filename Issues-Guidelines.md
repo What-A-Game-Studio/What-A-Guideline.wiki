@@ -23,6 +23,7 @@
 ## Additional informations :
 * 🔥 - `:fire` Urgent
 * 🚧 - `:construction:` Work in progress 
+* ⏰ - `:alarm_clock` Late commit
 
 
 
